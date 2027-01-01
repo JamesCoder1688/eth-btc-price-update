@@ -6,150 +6,6 @@
     "eth": {
       "data": [
         {
-          "timestamp": 1798102800,
-          "datetime": "2026/12/24 17:00:00",
-          "price_usd": 1566.04,
-          "price_cny": 10461.15
-        },
-        {
-          "timestamp": 1798106400,
-          "datetime": "2026/12/24 18:00:00",
-          "price_usd": 1571.97,
-          "price_cny": 10500.77
-        },
-        {
-          "timestamp": 1798110000,
-          "datetime": "2026/12/24 19:00:00",
-          "price_usd": 1565.64,
-          "price_cny": 10458.47
-        },
-        {
-          "timestamp": 1798113600,
-          "datetime": "2026/12/24 20:00:00",
-          "price_usd": 1561.82,
-          "price_cny": 10432.95
-        },
-        {
-          "timestamp": 1798117200,
-          "datetime": "2026/12/24 21:00:00",
-          "price_usd": 1567.82,
-          "price_cny": 10473.06
-        },
-        {
-          "timestamp": 1798120800,
-          "datetime": "2026/12/24 22:00:00",
-          "price_usd": 1566.67,
-          "price_cny": 10465.32
-        },
-        {
-          "timestamp": 1798124400,
-          "datetime": "2026/12/24 23:00:00",
-          "price_usd": 1573.96,
-          "price_cny": 10514.05
-        },
-        {
-          "timestamp": 1798128000,
-          "datetime": "2026/12/25 00:00:00",
-          "price_usd": 1577.31,
-          "price_cny": 10536.42
-        },
-        {
-          "timestamp": 1798131600,
-          "datetime": "2026/12/25 01:00:00",
-          "price_usd": 1581.25,
-          "price_cny": 10562.73
-        },
-        {
-          "timestamp": 1798135200,
-          "datetime": "2026/12/25 02:00:00",
-          "price_usd": 1570.98,
-          "price_cny": 10494.16
-        },
-        {
-          "timestamp": 1798138800,
-          "datetime": "2026/12/25 03:00:00",
-          "price_usd": 1544.37,
-          "price_cny": 10316.4
-        },
-        {
-          "timestamp": 1798142400,
-          "datetime": "2026/12/25 04:00:00",
-          "price_usd": 1533.19,
-          "price_cny": 10241.69
-        },
-        {
-          "timestamp": 1798146000,
-          "datetime": "2026/12/25 05:00:00",
-          "price_usd": 1544.8,
-          "price_cny": 10319.26
-        },
-        {
-          "timestamp": 1798149600,
-          "datetime": "2026/12/25 06:00:00",
-          "price_usd": 1548.14,
-          "price_cny": 10341.56
-        },
-        {
-          "timestamp": 1798153200,
-          "datetime": "2026/12/25 07:00:00",
-          "price_usd": 1556.74,
-          "price_cny": 10399.02
-        },
-        {
-          "timestamp": 1798156800,
-          "datetime": "2026/12/25 08:00:00",
-          "price_usd": 1560.64,
-          "price_cny": 10425.09
-        },
-        {
-          "timestamp": 1798160400,
-          "datetime": "2026/12/25 09:00:00",
-          "price_usd": 1559.78,
-          "price_cny": 10419.3
-        },
-        {
-          "timestamp": 1798164000,
-          "datetime": "2026/12/25 10:00:00",
-          "price_usd": 1568.84,
-          "price_cny": 10479.83
-        },
-        {
-          "timestamp": 1798167600,
-          "datetime": "2026/12/25 11:00:00",
-          "price_usd": 1562.78,
-          "price_cny": 10439.35
-        },
-        {
-          "timestamp": 1798171200,
-          "datetime": "2026/12/25 12:00:00",
-          "price_usd": 1564.23,
-          "price_cny": 10449.09
-        },
-        {
-          "timestamp": 1798174800,
-          "datetime": "2026/12/25 13:00:00",
-          "price_usd": 1563.55,
-          "price_cny": 10444.54
-        },
-        {
-          "timestamp": 1798178400,
-          "datetime": "2026/12/25 14:00:00",
-          "price_usd": 1573.33,
-          "price_cny": 10509.88
-        },
-        {
-          "timestamp": 1798182000,
-          "datetime": "2026/12/25 15:00:00",
-          "price_usd": 1572.65,
-          "price_cny": 10505.32
-        },
-        {
-          "timestamp": 1798185600,
-          "datetime": "2026/12/25 16:00:00",
-          "price_usd": 1578.36,
-          "price_cny": 10543.43
-        },
-        {
           "timestamp": 1798189200,
           "datetime": "2026/12/25 17:00:00",
           "price_usd": 1593.03,
@@ -676,16 +532,160 @@
           "datetime": "2026/12/29 08:00:00",
           "price_usd": 1573.46,
           "price_cny": 10510.74
+        },
+        {
+          "timestamp": 1798506000,
+          "datetime": "2026/12/29 09:00:00",
+          "price_usd": 1568.55,
+          "price_cny": 10477.94
+        },
+        {
+          "timestamp": 1798509600,
+          "datetime": "2026/12/29 10:00:00",
+          "price_usd": 1571.35,
+          "price_cny": 10496.62
+        },
+        {
+          "timestamp": 1798513200,
+          "datetime": "2026/12/29 11:00:00",
+          "price_usd": 1572.18,
+          "price_cny": 10502.19
+        },
+        {
+          "timestamp": 1798516800,
+          "datetime": "2026/12/29 12:00:00",
+          "price_usd": 1581.62,
+          "price_cny": 10565.23
+        },
+        {
+          "timestamp": 1798520400,
+          "datetime": "2026/12/29 13:00:00",
+          "price_usd": 1579.85,
+          "price_cny": 10553.37
+        },
+        {
+          "timestamp": 1798524000,
+          "datetime": "2026/12/29 14:00:00",
+          "price_usd": 1575.99,
+          "price_cny": 10527.6
+        },
+        {
+          "timestamp": 1798527600,
+          "datetime": "2026/12/29 15:00:00",
+          "price_usd": 1570.82,
+          "price_cny": 10493.09
+        },
+        {
+          "timestamp": 1798531200,
+          "datetime": "2026/12/29 16:00:00",
+          "price_usd": 1555.07,
+          "price_cny": 10387.84
+        },
+        {
+          "timestamp": 1798534800,
+          "datetime": "2026/12/29 17:00:00",
+          "price_usd": 1558.91,
+          "price_cny": 10413.51
+        },
+        {
+          "timestamp": 1798538400,
+          "datetime": "2026/12/29 18:00:00",
+          "price_usd": 1557.24,
+          "price_cny": 10402.34
+        },
+        {
+          "timestamp": 1798542000,
+          "datetime": "2026/12/29 19:00:00",
+          "price_usd": 1547.9,
+          "price_cny": 10339.96
+        },
+        {
+          "timestamp": 1798545600,
+          "datetime": "2026/12/29 20:00:00",
+          "price_usd": 1547.48,
+          "price_cny": 10337.17
+        },
+        {
+          "timestamp": 1798549200,
+          "datetime": "2026/12/29 21:00:00",
+          "price_usd": 1548.64,
+          "price_cny": 10344.94
+        },
+        {
+          "timestamp": 1798552800,
+          "datetime": "2026/12/29 22:00:00",
+          "price_usd": 1546.53,
+          "price_cny": 10330.79
+        },
+        {
+          "timestamp": 1798556400,
+          "datetime": "2026/12/29 23:00:00",
+          "price_usd": 1550.41,
+          "price_cny": 10356.73
+        },
+        {
+          "timestamp": 1798560000,
+          "datetime": "2026/12/30 00:00:00",
+          "price_usd": 1543.84,
+          "price_cny": 10312.83
+        },
+        {
+          "timestamp": 1798563600,
+          "datetime": "2026/12/30 01:00:00",
+          "price_usd": 1542.17,
+          "price_cny": 10301.69
+        },
+        {
+          "timestamp": 1798567200,
+          "datetime": "2026/12/30 02:00:00",
+          "price_usd": 1533.13,
+          "price_cny": 10241.34
+        },
+        {
+          "timestamp": 1798570800,
+          "datetime": "2026/12/30 03:00:00",
+          "price_usd": 1532.76,
+          "price_cny": 10238.84
+        },
+        {
+          "timestamp": 1798574400,
+          "datetime": "2026/12/30 04:00:00",
+          "price_usd": 1530.28,
+          "price_cny": 10222.28
+        },
+        {
+          "timestamp": 1798578000,
+          "datetime": "2026/12/30 05:00:00",
+          "price_usd": 1533.62,
+          "price_cny": 10244.61
+        },
+        {
+          "timestamp": 1798581600,
+          "datetime": "2026/12/30 06:00:00",
+          "price_usd": 1539.06,
+          "price_cny": 10280.95
+        },
+        {
+          "timestamp": 1798585200,
+          "datetime": "2026/12/30 07:00:00",
+          "price_usd": 1537.56,
+          "price_cny": 10270.93
+        },
+        {
+          "timestamp": 1798588800,
+          "datetime": "2026/12/30 08:00:00",
+          "price_usd": 1536.58,
+          "price_cny": 10264.35
         }
       ],
       "summary": {
         "start_price": {
-          "usd": 1566.04,
-          "cny": 10461.15
+          "usd": 1593.03,
+          "cny": 10641.43
         },
         "end_price": {
-          "usd": 1573.46,
-          "cny": 10510.74
+          "usd": 1536.58,
+          "cny": 10264.35
         },
         "high_price": {
           "usd": 1612.17,
@@ -695,155 +695,11 @@
           "usd": 1528.01,
           "cny": 10207.11
         },
-        "change_percent": 0.47
+        "change_percent": -3.54
       }
     },
     "btc": {
       "data": [
-        {
-          "timestamp": 1798102800,
-          "datetime": "2026/12/24 17:00:00",
-          "price_usd": 48044.73,
-          "price_cny": 320938.77
-        },
-        {
-          "timestamp": 1798106400,
-          "datetime": "2026/12/24 18:00:00",
-          "price_usd": 48208.75,
-          "price_cny": 322034.44
-        },
-        {
-          "timestamp": 1798110000,
-          "datetime": "2026/12/24 19:00:00",
-          "price_usd": 48180.34,
-          "price_cny": 321844.67
-        },
-        {
-          "timestamp": 1798113600,
-          "datetime": "2026/12/24 20:00:00",
-          "price_usd": 48262.01,
-          "price_cny": 322390.23
-        },
-        {
-          "timestamp": 1798117200,
-          "datetime": "2026/12/24 21:00:00",
-          "price_usd": 48464.21,
-          "price_cny": 323740.93
-        },
-        {
-          "timestamp": 1798120800,
-          "datetime": "2026/12/24 22:00:00",
-          "price_usd": 48546.81,
-          "price_cny": 324292.71
-        },
-        {
-          "timestamp": 1798124400,
-          "datetime": "2026/12/24 23:00:00",
-          "price_usd": 48996.92,
-          "price_cny": 327299.44
-        },
-        {
-          "timestamp": 1798128000,
-          "datetime": "2026/12/25 00:00:00",
-          "price_usd": 49340.2,
-          "price_cny": 329592.53
-        },
-        {
-          "timestamp": 1798131600,
-          "datetime": "2026/12/25 01:00:00",
-          "price_usd": 49773.14,
-          "price_cny": 332484.59
-        },
-        {
-          "timestamp": 1798135200,
-          "datetime": "2026/12/25 02:00:00",
-          "price_usd": 49542.64,
-          "price_cny": 330944.83
-        },
-        {
-          "timestamp": 1798138800,
-          "datetime": "2026/12/25 03:00:00",
-          "price_usd": 48627.18,
-          "price_cny": 324829.53
-        },
-        {
-          "timestamp": 1798142400,
-          "datetime": "2026/12/25 04:00:00",
-          "price_usd": 48342.63,
-          "price_cny": 322928.77
-        },
-        {
-          "timestamp": 1798146000,
-          "datetime": "2026/12/25 05:00:00",
-          "price_usd": 48554.16,
-          "price_cny": 324341.8
-        },
-        {
-          "timestamp": 1798149600,
-          "datetime": "2026/12/25 06:00:00",
-          "price_usd": 48569.58,
-          "price_cny": 324444.79
-        },
-        {
-          "timestamp": 1798153200,
-          "datetime": "2026/12/25 07:00:00",
-          "price_usd": 49033.21,
-          "price_cny": 327541.85
-        },
-        {
-          "timestamp": 1798156800,
-          "datetime": "2026/12/25 08:00:00",
-          "price_usd": 49201.96,
-          "price_cny": 328669.08
-        },
-        {
-          "timestamp": 1798160400,
-          "datetime": "2026/12/25 09:00:00",
-          "price_usd": 49308.55,
-          "price_cny": 329381.14
-        },
-        {
-          "timestamp": 1798164000,
-          "datetime": "2026/12/25 10:00:00",
-          "price_usd": 49528.23,
-          "price_cny": 330848.56
-        },
-        {
-          "timestamp": 1798167600,
-          "datetime": "2026/12/25 11:00:00",
-          "price_usd": 49348.9,
-          "price_cny": 329650.69
-        },
-        {
-          "timestamp": 1798171200,
-          "datetime": "2026/12/25 12:00:00",
-          "price_usd": 49346.61,
-          "price_cny": 329635.32
-        },
-        {
-          "timestamp": 1798174800,
-          "datetime": "2026/12/25 13:00:00",
-          "price_usd": 49330.34,
-          "price_cny": 329526.64
-        },
-        {
-          "timestamp": 1798178400,
-          "datetime": "2026/12/25 14:00:00",
-          "price_usd": 49675.45,
-          "price_cny": 331832
-        },
-        {
-          "timestamp": 1798182000,
-          "datetime": "2026/12/25 15:00:00",
-          "price_usd": 49712.13,
-          "price_cny": 332077.03
-        },
-        {
-          "timestamp": 1798185600,
-          "datetime": "2026/12/25 16:00:00",
-          "price_usd": 49881.72,
-          "price_cny": 333209.91
-        },
         {
           "timestamp": 1798189200,
           "datetime": "2026/12/25 17:00:00",
@@ -1371,174 +1227,174 @@
           "datetime": "2026/12/29 08:00:00",
           "price_usd": 48988.81,
           "price_cny": 327245.27
+        },
+        {
+          "timestamp": 1798506000,
+          "datetime": "2026/12/29 09:00:00",
+          "price_usd": 48907.81,
+          "price_cny": 326704.19
+        },
+        {
+          "timestamp": 1798509600,
+          "datetime": "2026/12/29 10:00:00",
+          "price_usd": 48915.47,
+          "price_cny": 326755.33
+        },
+        {
+          "timestamp": 1798513200,
+          "datetime": "2026/12/29 11:00:00",
+          "price_usd": 48837.03,
+          "price_cny": 326231.36
+        },
+        {
+          "timestamp": 1798516800,
+          "datetime": "2026/12/29 12:00:00",
+          "price_usd": 49095.98,
+          "price_cny": 327961.18
+        },
+        {
+          "timestamp": 1798520400,
+          "datetime": "2026/12/29 13:00:00",
+          "price_usd": 49142.92,
+          "price_cny": 328274.69
+        },
+        {
+          "timestamp": 1798524000,
+          "datetime": "2026/12/29 14:00:00",
+          "price_usd": 49000.71,
+          "price_cny": 327324.72
+        },
+        {
+          "timestamp": 1798527600,
+          "datetime": "2026/12/29 15:00:00",
+          "price_usd": 48905.83,
+          "price_cny": 326690.93
+        },
+        {
+          "timestamp": 1798531200,
+          "datetime": "2026/12/29 16:00:00",
+          "price_usd": 48478.42,
+          "price_cny": 323835.83
+        },
+        {
+          "timestamp": 1798534800,
+          "datetime": "2026/12/29 17:00:00",
+          "price_usd": 48641.62,
+          "price_cny": 324926.01
+        },
+        {
+          "timestamp": 1798538400,
+          "datetime": "2026/12/29 18:00:00",
+          "price_usd": 48622.55,
+          "price_cny": 324798.65
+        },
+        {
+          "timestamp": 1798542000,
+          "datetime": "2026/12/29 19:00:00",
+          "price_usd": 48284.12,
+          "price_cny": 322537.91
+        },
+        {
+          "timestamp": 1798545600,
+          "datetime": "2026/12/29 20:00:00",
+          "price_usd": 48245.97,
+          "price_cny": 322283.08
+        },
+        {
+          "timestamp": 1798549200,
+          "datetime": "2026/12/29 21:00:00",
+          "price_usd": 48328.51,
+          "price_cny": 322834.44
+        },
+        {
+          "timestamp": 1798552800,
+          "datetime": "2026/12/29 22:00:00",
+          "price_usd": 48232.35,
+          "price_cny": 322192.12
+        },
+        {
+          "timestamp": 1798556400,
+          "datetime": "2026/12/29 23:00:00",
+          "price_usd": 48335.4,
+          "price_cny": 322880.5
+        },
+        {
+          "timestamp": 1798560000,
+          "datetime": "2026/12/30 00:00:00",
+          "price_usd": 48244.08,
+          "price_cny": 322270.48
+        },
+        {
+          "timestamp": 1798563600,
+          "datetime": "2026/12/30 01:00:00",
+          "price_usd": 48164.49,
+          "price_cny": 321738.8
+        },
+        {
+          "timestamp": 1798567200,
+          "datetime": "2026/12/30 02:00:00",
+          "price_usd": 48023.65,
+          "price_cny": 320797.96
+        },
+        {
+          "timestamp": 1798570800,
+          "datetime": "2026/12/30 03:00:00",
+          "price_usd": 47926.77,
+          "price_cny": 320150.83
+        },
+        {
+          "timestamp": 1798574400,
+          "datetime": "2026/12/30 04:00:00",
+          "price_usd": 47809.13,
+          "price_cny": 319364.96
+        },
+        {
+          "timestamp": 1798578000,
+          "datetime": "2026/12/30 05:00:00",
+          "price_usd": 47908.38,
+          "price_cny": 320028
+        },
+        {
+          "timestamp": 1798581600,
+          "datetime": "2026/12/30 06:00:00",
+          "price_usd": 48097.18,
+          "price_cny": 321289.16
+        },
+        {
+          "timestamp": 1798585200,
+          "datetime": "2026/12/30 07:00:00",
+          "price_usd": 48113.21,
+          "price_cny": 321396.22
+        },
+        {
+          "timestamp": 1798588800,
+          "datetime": "2026/12/30 08:00:00",
+          "price_usd": 48039.53,
+          "price_cny": 320904.06
         }
       ],
       "summary": {
         "start_price": {
-          "usd": 48044.73,
-          "cny": 320938.77
+          "usd": 50045.66,
+          "cny": 334304.99
         },
         "end_price": {
-          "usd": 48988.81,
-          "cny": 327245.27
+          "usd": 48039.53,
+          "cny": 320904.06
         },
         "high_price": {
           "usd": 50412.06,
           "cny": 336752.56
         },
         "low_price": {
-          "usd": 47974.81,
-          "cny": 320471.73
+          "usd": 47809.13,
+          "cny": 319364.99
         },
-        "change_percent": 1.97
+        "change_percent": -4.01
       }
     },
     "doge": {
       "data": [
-        {
-          "timestamp": 1798102800,
-          "datetime": "2026/12/24 17:00:00",
-          "price_usd": 0.05,
-          "price_cny": 0.34
-        },
-        {
-          "timestamp": 1798106400,
-          "datetime": "2026/12/24 18:00:00",
-          "price_usd": 0.05,
-          "price_cny": 0.34
-        },
-        {
-          "timestamp": 1798110000,
-          "datetime": "2026/12/24 19:00:00",
-          "price_usd": 0.05,
-          "price_cny": 0.33
-        },
-        {
-          "timestamp": 1798113600,
-          "datetime": "2026/12/24 20:00:00",
-          "price_usd": 0.05,
-          "price_cny": 0.33
-        },
-        {
-          "timestamp": 1798117200,
-          "datetime": "2026/12/24 21:00:00",
-          "price_usd": 0.05,
-          "price_cny": 0.33
-        },
-        {
-          "timestamp": 1798120800,
-          "datetime": "2026/12/24 22:00:00",
-          "price_usd": 0.05,
-          "price_cny": 0.34
-        },
-        {
-          "timestamp": 1798124400,
-          "datetime": "2026/12/24 23:00:00",
-          "price_usd": 0.05,
-          "price_cny": 0.34
-        },
-        {
-          "timestamp": 1798128000,
-          "datetime": "2026/12/25 00:00:00",
-          "price_usd": 0.05,
-          "price_cny": 0.34
-        },
-        {
-          "timestamp": 1798131600,
-          "datetime": "2026/12/25 01:00:00",
-          "price_usd": 0.05,
-          "price_cny": 0.34
-        },
-        {
-          "timestamp": 1798135200,
-          "datetime": "2026/12/25 02:00:00",
-          "price_usd": 0.05,
-          "price_cny": 0.34
-        },
-        {
-          "timestamp": 1798138800,
-          "datetime": "2026/12/25 03:00:00",
-          "price_usd": 0.05,
-          "price_cny": 0.33
-        },
-        {
-          "timestamp": 1798142400,
-          "datetime": "2026/12/25 04:00:00",
-          "price_usd": 0.05,
-          "price_cny": 0.33
-        },
-        {
-          "timestamp": 1798146000,
-          "datetime": "2026/12/25 05:00:00",
-          "price_usd": 0.05,
-          "price_cny": 0.33
-        },
-        {
-          "timestamp": 1798149600,
-          "datetime": "2026/12/25 06:00:00",
-          "price_usd": 0.05,
-          "price_cny": 0.33
-        },
-        {
-          "timestamp": 1798153200,
-          "datetime": "2026/12/25 07:00:00",
-          "price_usd": 0.05,
-          "price_cny": 0.33
-        },
-        {
-          "timestamp": 1798156800,
-          "datetime": "2026/12/25 08:00:00",
-          "price_usd": 0.05,
-          "price_cny": 0.34
-        },
-        {
-          "timestamp": 1798160400,
-          "datetime": "2026/12/25 09:00:00",
-          "price_usd": 0.05,
-          "price_cny": 0.33
-        },
-        {
-          "timestamp": 1798164000,
-          "datetime": "2026/12/25 10:00:00",
-          "price_usd": 0.05,
-          "price_cny": 0.34
-        },
-        {
-          "timestamp": 1798167600,
-          "datetime": "2026/12/25 11:00:00",
-          "price_usd": 0.05,
-          "price_cny": 0.33
-        },
-        {
-          "timestamp": 1798171200,
-          "datetime": "2026/12/25 12:00:00",
-          "price_usd": 0.05,
-          "price_cny": 0.33
-        },
-        {
-          "timestamp": 1798174800,
-          "datetime": "2026/12/25 13:00:00",
-          "price_usd": 0.05,
-          "price_cny": 0.33
-        },
-        {
-          "timestamp": 1798178400,
-          "datetime": "2026/12/25 14:00:00",
-          "price_usd": 0.05,
-          "price_cny": 0.34
-        },
-        {
-          "timestamp": 1798182000,
-          "datetime": "2026/12/25 15:00:00",
-          "price_usd": 0.05,
-          "price_cny": 0.34
-        },
-        {
-          "timestamp": 1798185600,
-          "datetime": "2026/12/25 16:00:00",
-          "price_usd": 0.05,
-          "price_cny": 0.34
-        },
         {
           "timestamp": 1798189200,
           "datetime": "2026/12/25 17:00:00",
@@ -2066,6 +1922,150 @@
           "datetime": "2026/12/29 08:00:00",
           "price_usd": 0.05,
           "price_cny": 0.32
+        },
+        {
+          "timestamp": 1798506000,
+          "datetime": "2026/12/29 09:00:00",
+          "price_usd": 0.05,
+          "price_cny": 0.32
+        },
+        {
+          "timestamp": 1798509600,
+          "datetime": "2026/12/29 10:00:00",
+          "price_usd": 0.05,
+          "price_cny": 0.32
+        },
+        {
+          "timestamp": 1798513200,
+          "datetime": "2026/12/29 11:00:00",
+          "price_usd": 0.05,
+          "price_cny": 0.32
+        },
+        {
+          "timestamp": 1798516800,
+          "datetime": "2026/12/29 12:00:00",
+          "price_usd": 0.05,
+          "price_cny": 0.32
+        },
+        {
+          "timestamp": 1798520400,
+          "datetime": "2026/12/29 13:00:00",
+          "price_usd": 0.05,
+          "price_cny": 0.32
+        },
+        {
+          "timestamp": 1798524000,
+          "datetime": "2026/12/29 14:00:00",
+          "price_usd": 0.05,
+          "price_cny": 0.32
+        },
+        {
+          "timestamp": 1798527600,
+          "datetime": "2026/12/29 15:00:00",
+          "price_usd": 0.05,
+          "price_cny": 0.32
+        },
+        {
+          "timestamp": 1798531200,
+          "datetime": "2026/12/29 16:00:00",
+          "price_usd": 0.05,
+          "price_cny": 0.31
+        },
+        {
+          "timestamp": 1798534800,
+          "datetime": "2026/12/29 17:00:00",
+          "price_usd": 0.05,
+          "price_cny": 0.31
+        },
+        {
+          "timestamp": 1798538400,
+          "datetime": "2026/12/29 18:00:00",
+          "price_usd": 0.05,
+          "price_cny": 0.31
+        },
+        {
+          "timestamp": 1798542000,
+          "datetime": "2026/12/29 19:00:00",
+          "price_usd": 0.05,
+          "price_cny": 0.31
+        },
+        {
+          "timestamp": 1798545600,
+          "datetime": "2026/12/29 20:00:00",
+          "price_usd": 0.05,
+          "price_cny": 0.31
+        },
+        {
+          "timestamp": 1798549200,
+          "datetime": "2026/12/29 21:00:00",
+          "price_usd": 0.05,
+          "price_cny": 0.31
+        },
+        {
+          "timestamp": 1798552800,
+          "datetime": "2026/12/29 22:00:00",
+          "price_usd": 0.05,
+          "price_cny": 0.31
+        },
+        {
+          "timestamp": 1798556400,
+          "datetime": "2026/12/29 23:00:00",
+          "price_usd": 0.05,
+          "price_cny": 0.31
+        },
+        {
+          "timestamp": 1798560000,
+          "datetime": "2026/12/30 00:00:00",
+          "price_usd": 0.05,
+          "price_cny": 0.31
+        },
+        {
+          "timestamp": 1798563600,
+          "datetime": "2026/12/30 01:00:00",
+          "price_usd": 0.05,
+          "price_cny": 0.31
+        },
+        {
+          "timestamp": 1798567200,
+          "datetime": "2026/12/30 02:00:00",
+          "price_usd": 0.05,
+          "price_cny": 0.31
+        },
+        {
+          "timestamp": 1798570800,
+          "datetime": "2026/12/30 03:00:00",
+          "price_usd": 0.05,
+          "price_cny": 0.31
+        },
+        {
+          "timestamp": 1798574400,
+          "datetime": "2026/12/30 04:00:00",
+          "price_usd": 0.05,
+          "price_cny": 0.31
+        },
+        {
+          "timestamp": 1798578000,
+          "datetime": "2026/12/30 05:00:00",
+          "price_usd": 0.05,
+          "price_cny": 0.31
+        },
+        {
+          "timestamp": 1798581600,
+          "datetime": "2026/12/30 06:00:00",
+          "price_usd": 0.05,
+          "price_cny": 0.31
+        },
+        {
+          "timestamp": 1798585200,
+          "datetime": "2026/12/30 07:00:00",
+          "price_usd": 0.05,
+          "price_cny": 0.31
+        },
+        {
+          "timestamp": 1798588800,
+          "datetime": "2026/12/30 08:00:00",
+          "price_usd": 0.05,
+          "price_cny": 0.31
         }
       ],
       "summary": {
@@ -2075,7 +2075,7 @@
         },
         "end_price": {
           "usd": 0.05,
-          "cny": 0.32
+          "cny": 0.31
         },
         "high_price": {
           "usd": 0.05,
@@ -2089,5 +2089,5 @@
       }
     }
   },
-  "last_updated": "2026/12/31 16:42:19"
+  "last_updated": "2027/01/01 16:58:30"
 }
